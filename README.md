@@ -197,31 +197,31 @@ The documentation for the CoreUI Free Bootstrap Admin Template is hosted at our 
 CoreUI Bootstrap Admin Templates are built on top of CoreUI and CoreUI PRO UI components libraries, including all of these components.
 
 - [Bootstrap Accordion](https://coreui.io/bootstrap/docs/components/accordion/)
-- [Bootstrap Alert](https://coreui.io/bootstrap/docs/components/alert/)
+- [Bootstrap Alert](https://coreui.io/bootstrap/docs/components/alerts/)
 - [Bootstrap Autocomplete](https://coreui.io/bootstrap/docs/forms/autocomplete/) **PRO**
 - [Bootstrap Avatar](https://coreui.io/bootstrap/docs/components/avatar/)
 - [Bootstrap Badge](https://coreui.io/bootstrap/docs/components/badge/)
 - [Bootstrap Breadcrumb](https://coreui.io/bootstrap/docs/components/breadcrumb/)
-- [Bootstrap Button](https://coreui.io/bootstrap/docs/components/button/)
+- [Bootstrap Button](https://coreui.io/bootstrap/docs/components/buttons/)
 - [Bootstrap Button Group](https://coreui.io/bootstrap/docs/components/button-group/)
 - [Bootstrap Callout](https://coreui.io/bootstrap/docs/components/callout/)
 - [Bootstrap Card](https://coreui.io/bootstrap/docs/components/card/)
 - [Bootstrap Carousel](https://coreui.io/bootstrap/docs/components/carousel/)
-- [Bootstrap Checkbox](https://coreui.io/bootstrap/docs/forms/checkbox/)
+- [Bootstrap Checkbox](https://coreui.io/bootstrap/docs/forms/checks-radios/#checks)
 - [Bootstrap Close Button](https://coreui.io/bootstrap/docs/components/close-button/)
 - [Bootstrap Calendar](https://coreui.io/bootstrap/docs/components/calendar/) **PRO**
 - [Bootstrap Collapse](https://coreui.io/bootstrap/docs/components/collapse/)
 - [Bootstrap Date Picker](https://coreui.io/bootstrap/docs/forms/date-picker/) **PRO**
 - [Bootstrap Date Range Picker](https://coreui.io/bootstrap/docs/forms/date-range-picker/) **PRO**
-- [Bootstrap Dropdown](https://coreui.io/bootstrap/docs/components/dropdown/)
+- [Bootstrap Dropdown](https://coreui.io/bootstrap/docs/components/dropdowns/)
 - [Bootstrap Floating Labels](https://coreui.io/bootstrap/docs/forms/floating-labels/)
 - [Bootstrap Footer](https://coreui.io/bootstrap/docs/components/footer/)
 - [Bootstrap Header](https://coreui.io/bootstrap/docs/components/header/)
-- [Bootstrap Image](https://coreui.io/bootstrap/docs/components/image/)
-- [Bootstrap Input](https://coreui.io/bootstrap/docs/forms/input/)
+- [Bootstrap Image](https://coreui.io/bootstrap/docs/content/images/)
+- [Bootstrap Input](https://coreui.io/bootstrap/docs/forms/form-control/)
 - [Bootstrap Input Group](https://coreui.io/bootstrap/docs/forms/input-group/)
 - [Bootstrap List Group](https://coreui.io/bootstrap/docs/components/list-group/)
-- [Bootstrap Loading Button](https://coreui.io/bootstrap/docs/components/loading-button/) **PRO**
+- [Bootstrap Loading Button](https://coreui.io/bootstrap/docs/components/loading-buttons/) **PRO**
 - [Bootstrap Modal](https://coreui.io/bootstrap/docs/components/modal/)
 - [Bootstrap Multi Select](https://coreui.io/bootstrap/docs/forms/multi-select/) **PRO**
 - [Bootstrap Navs & Tabs](https://coreui.io/bootstrap/docs/components/navs-tabs/)
@@ -229,24 +229,24 @@ CoreUI Bootstrap Admin Templates are built on top of CoreUI and CoreUI PRO UI co
 - [Bootstrap Offcanvas](https://coreui.io/bootstrap/docs/components/offcanvas/)
 - [Bootstrap Pagination](https://coreui.io/bootstrap/docs/components/pagination/)
 - [Bootstrap Password Input](https://coreui.io/bootstrap/docs/forms/password-input/) **PRO**
-- [Bootstrap Placeholder](https://coreui.io/bootstrap/docs/components/placeholder/)
-- [Bootstrap Popover](https://coreui.io/bootstrap/docs/components/popover/)
+- [Bootstrap Placeholder](https://coreui.io/bootstrap/docs/components/placeholders/)
+- [Bootstrap Popover](https://coreui.io/bootstrap/docs/components/popovers/)
 - [Bootstrap Progress](https://coreui.io/bootstrap/docs/components/progress/)
-- [Bootstrap Radio](https://coreui.io/bootstrap/docs/forms/radio/)
+- [Bootstrap Radio](https://coreui.io/bootstrap/docs/forms/checks-radios/#radios)
 - [Bootstrap Range](https://coreui.io/bootstrap/docs/forms/range/)
 - [Bootstrap Range Slider](https://coreui.io/bootstrap/docs/forms/range-slider/) **PRO**
 - [Bootstrap Rating](https://coreui.io/bootstrap/docs/forms/rating/) **PRO**
 - [Bootstrap Search Button](https://coreui.io/bootstrap/docs/components/search-button/)
 - [Bootstrap Select](https://coreui.io/bootstrap/docs/forms/select/)
 - [Bootstrap Sidebar](https://coreui.io/bootstrap/docs/components/sidebar/)
-- [Bootstrap Spinner](https://coreui.io/bootstrap/docs/components/spinner/)
+- [Bootstrap Spinner](https://coreui.io/bootstrap/docs/components/spinners/)
 - [Bootstrap Stepper](https://coreui.io/bootstrap/docs/forms/stepper/) **PRO**
-- [Bootstrap Switch](https://coreui.io/bootstrap/docs/forms/switch/)
-- [Bootstrap Table](https://coreui.io/bootstrap/docs/components/table/)
-- [Bootstrap Textarea](https://coreui.io/bootstrap/docs/forms/textarea/)
+- [Bootstrap Switch](https://coreui.io/bootstrap/docs/forms/checks-radios/#switches)
+- [Bootstrap Table](https://coreui.io/bootstrap/docs/content/tables/)
+- [Bootstrap Textarea](https://coreui.io/bootstrap/docs/forms/form-control/)
 - [Bootstrap Time Picker](https://coreui.io/bootstrap/docs/forms/time-picker/) **PRO**
-- [Bootstrap Toast](https://coreui.io/bootstrap/docs/components/toast/)
-- [Bootstrap Tooltip](https://coreui.io/bootstrap/docs/components/tooltip/)
+- [Bootstrap Toast](https://coreui.io/bootstrap/docs/components/toasts/)
+- [Bootstrap Tooltip](https://coreui.io/bootstrap/docs/components/tooltips/)
 
 ## Contributing
 
